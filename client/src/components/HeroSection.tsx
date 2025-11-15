@@ -46,7 +46,7 @@ export default function HeroSection() {
             where children can play, learn, and grow under the guidance of caring, qualified educators.
           </p>
           <p className="text-lg md:text-xl font-semibold text-secondary" data-testid="text-service-radius">
-            Proudly serving families within a 100-mile radius of Franklin, IN
+            Proudly serving families within a 10-mile radius of Franklin, IN
           </p>
         </div>
         

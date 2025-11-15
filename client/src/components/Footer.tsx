@@ -5,7 +5,7 @@ export default function Footer() {
         <div className="text-center space-y-6">
           <div>
             <p className="text-base md:text-lg text-foreground font-medium mb-2" data-testid="text-footer-service-area">
-              Serving Franklin, Indianapolis, and surrounding communities within a 100-mile radius
+              Serving Franklin, Indianapolis, and surrounding communities within a 10-mile radius
             </p>
             <p className="text-sm text-muted-foreground" data-testid="text-footer-address">
               1130 West Jefferson Street, Suite B & C, Franklin, IN 46131

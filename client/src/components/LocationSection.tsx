@@ -19,7 +19,7 @@ export default function LocationSection() {
             </p>
           </div>
           <p className="text-base md:text-lg text-foreground font-medium" data-testid="text-service-area">
-            Proudly serving Franklin, Indianapolis, and communities within 100 miles
+            Proudly serving Franklin, Indianapolis, and communities within 10 miles
           </p>
         </div>
         
