@@ -12,8 +12,9 @@ export default function Header() {
             data-testid="img-logo"
           />
           <div className="flex flex-col">
-            <h1 className="text-2xl md:text-3xl font-bold text-foreground" data-testid="text-business-name">
-              Kindercare USA
+            <h1 className="text-2xl md:text-3xl font-bold text-destructive flex items-center gap-2" data-testid="text-business-name">
+              <span>Kindercare USA</span>
+              <span className="text-2xl" data-testid="icon-usa-flag">🇺🇸</span>
             </h1>
             <p className="text-sm md:text-base italic text-muted-foreground font-normal" data-testid="text-tagline">
               Warm, safe, and engaging childcare in Franklin, Indiana.
