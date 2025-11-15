@@ -12,7 +12,7 @@ import { Loader2 } from "lucide-react";
 
 const contactFormSchema = z.object({
   parentName: z.string().min(1, "Parent/Guardian name is required"),
-  childName: z.string().optional(),
+  childAge: z.string().optional(),
   phone: z.string().min(10, "Phone number is required"),
   email: z.string().email("Valid email is required"),
   message: z.string().optional(),
@@ -28,7 +28,7 @@ export default function ContactForm() {
     resolver: zodResolver(contactFormSchema),
     defaultValues: {
       parentName: "",
-      childName: "",
+      childAge: "",
       phone: "",
       email: "",
       message: "",
@@ -91,12 +91,12 @@ export default function ContactForm() {
                 </div>
                 
                 <div className="space-y-2">
-                  <Label htmlFor="childName" data-testid="label-child-name">Child's Name</Label>
+                  <Label htmlFor="childAge" data-testid="label-child-age">Child's Age</Label>
                   <Input
-                    id="childName"
-                    placeholder="Jane Doe"
-                    {...form.register("childName")}
-                    data-testid="input-child-name"
+                    id="childAge"
+                    placeholder="e.g., 3 years"
+                    {...form.register("childAge")}
+                    data-testid="input-child-age"
                   />
                 </div>
               </div>
