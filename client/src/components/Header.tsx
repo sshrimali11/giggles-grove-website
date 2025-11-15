@@ -1,4 +1,5 @@
 import logoImage from "@assets/Kindercare USA logo_1763237669057.jpg";
+import usaFlagImage from "@assets/generated_images/USA_flag_icon_20e15490.png";
 
 export default function Header() {
   return (
@@ -14,7 +15,12 @@ export default function Header() {
           <div className="flex flex-col">
             <h1 className="text-2xl md:text-3xl font-bold flex items-center gap-2" data-testid="text-business-name">
               <span className="bg-gradient-to-r from-red-500 to-red-400 bg-clip-text text-transparent">KINDERCARE USA</span>
-              <span className="text-2xl" data-testid="icon-usa-flag">🇺🇸</span>
+              <img 
+                src={usaFlagImage} 
+                alt="USA Flag" 
+                className="h-6 w-6 md:h-8 md:w-8" 
+                data-testid="img-usa-flag"
+              />
             </h1>
             <p className="text-sm md:text-base italic text-foreground/70 font-normal" data-testid="text-tagline">
               Warm, safe, and engaging childcare in Franklin, Indiana.
