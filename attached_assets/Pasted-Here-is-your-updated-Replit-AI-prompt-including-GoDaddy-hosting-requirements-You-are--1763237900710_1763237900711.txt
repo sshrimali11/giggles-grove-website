@@ -1,0 +1,93 @@
+Here is your updated **Replit AI prompt** including GoDaddy hosting requirements:
+
+---
+
+You are an expert front-end developer.
+Create a **responsive “Coming Soon” single-page website** for a new **children’s daycare** called **“Kindercare USA.”**
+
+**Business Details:**
+
+* Name: **Kindercare USA**
+* Address: **1130 West Jefferson Street, Suite B & C, Franklin, IN 46131**
+* Use the **attached logo** (`logo.png`) at the top of the page.
+* The site will be **hosted on GoDaddy**, so all code must be fully compatible with standard GoDaddy hosting (no special server configurations or exotic frameworks).
+
+---
+
+### **Page Content Requirements**
+
+#### **1. Header**
+
+* Display the logo (left) and the business name “Kindercare USA.”
+* Include a tagline such as:
+  *“Warm, safe, and engaging childcare in Franklin, Indiana.”*
+
+#### **2. “Coming Soon” Section**
+
+* A large “Coming Soon” headline.
+* A short, friendly paragraph describing the daycare.
+* Mention that the facility serves families within a **100-mile radius** of Franklin, IN.
+
+#### **3. Contact Form**
+
+A simple contact form with fields:
+
+* Parent/Guardian Name (required)
+* Child's Name (optional)
+* Phone Number (required)
+* Email Address (required)
+* Message (optional)
+
+**Form behavior:**
+
+* When submitted, the form should **send all information via email to `vanducarina@gmail.com`.**
+* Use a solution compatible with **GoDaddy hosting**, such as:
+
+  * A standard **PHP mail() script**, OR
+  * An integrated HTML form that posts to a simple backend file like `sendmail.php`.
+
+Replit should generate the necessary file (e.g., `sendmail.php`) that works on GoDaddy.
+
+#### **4. Location Section**
+
+* Show the full address.
+* Include an embedded **Google Map** of the location.
+
+#### **5. Footer**
+
+* Copyright text:
+  `© 2025 Kindercare USA. All rights reserved.`
+* A small line mentioning: “Serving Franklin, Indianapolis, and surrounding communities within a 100-mile radius.”
+
+---
+
+### **SEO & Marketing Requirements**
+
+Include **search engine optimization** tailored for Google and local audiences:
+
+* Proper **<title>** and **meta description** tags for:
+
+  * “children daycare Franklin IN”
+  * “Kindercare USA”
+  * “child care near Franklin Indiana”
+* Add semantic HTML headings (`h1`, `h2`, etc.).
+* Add keyword-rich but natural content about:
+
+  * Early childcare
+  * Safety, learning, nurturing environment
+  * Franklin, Indiana daycare
+  * 100-mile service radius
+* Include **mobile-friendly responsive design** and fast loading CSS.
+
+---
+
+### **Technical Requirements**
+
+* Use **HTML, CSS, JavaScript**, and **PHP for email sending**.
+* No heavy or unsupported frameworks — must run cleanly on **GoDaddy hosting**.
+* Code must be clean, professional, and well-commented.
+* Generate all required project files (HTML, CSS, JS, images folder, and `sendmail.php`).
+
+---
+
+If you want, I can also generate the complete code package for you (HTML + CSS + JS + PHP).
