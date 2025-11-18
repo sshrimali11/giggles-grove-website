@@ -32,7 +32,7 @@ export default function LocationSection() {
             allowFullScreen
             loading="lazy"
             referrerPolicy="no-referrer-when-downgrade"
-            title="Kindercare USA Location"
+            title="Giggles Grove Location"
             className="w-full h-[400px] md:h-[500px]"
             data-testid="iframe-map"
           />

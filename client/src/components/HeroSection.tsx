@@ -38,7 +38,7 @@ export default function HeroSection() {
         
         <div className="space-y-4 mb-8 text-white">
           <p className="text-lg md:text-xl leading-relaxed" data-testid="text-hero-description-1">
-            Kindercare USA is opening its doors to provide exceptional childcare where every child 
+            Giggles Grove is opening its doors to provide exceptional childcare where every child 
             is nurtured, every milestone is celebrated, and every day is filled with joy and learning.
           </p>
           <p className="text-lg md:text-xl leading-relaxed" data-testid="text-hero-description-2">

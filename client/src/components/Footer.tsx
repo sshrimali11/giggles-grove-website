@@ -14,7 +14,7 @@ export default function Footer() {
           
           <div className="border-t pt-6">
             <p className="text-sm text-muted-foreground" data-testid="text-copyright">
-              © 2025 Kindercare USA. All rights reserved.
+              © 2025 Giggles Grove. All rights reserved.
             </p>
           </div>
         </div>
