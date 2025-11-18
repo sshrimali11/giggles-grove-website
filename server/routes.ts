@@ -59,7 +59,7 @@ export async function registerRoutes(app: Express): Promise<Server> {
       
       await client.emails.send({
         from: fromEmail,
-        to: 'vanducarina@gmail.com',
+        to: 'gigglesgrovecorp@gmail.com',
         subject: 'New Contact Form Submission - Giggles Grove',
         html: emailHtml,
       });

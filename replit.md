@@ -66,7 +66,7 @@ Preferred communication style: Simple, everyday language.
 
 **Email Service Integration:**
 - Resend API client for transactional email delivery
-- Email sent to: vanducarina@gmail.com
+- Email sent to: gigglesgrovecorp@gmail.com
 - HTML-formatted email templates with form submission data
 - Replit Connectors integration for secure credential management
 
