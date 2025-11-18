@@ -2,7 +2,7 @@ import logoImage from "@assets/logo1_1763425785921.jpg";
 
 export default function Header() {
   return (
-    <header className="bg-white dark:bg-gray-900 border-b sticky top-0 z-50">
+    <header className="bg-gradient-to-r from-orange-50 via-yellow-50 to-cyan-50 dark:from-gray-900 dark:to-gray-800 border-b sticky top-0 z-50">
       <div className="max-w-6xl mx-auto px-6 md:px-12 py-4">
         <div className="flex flex-col md:flex-row md:items-center gap-3">
           <img 
